@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#16130f"/>
+  <rect x="40" y="40" width="1120" height="550" rx="14" fill="none" stroke="#3a342b" stroke-width="2"/>
+  <g transform="translate(90,110)">
+    <rect x="0" y="0" width="92" height="92" rx="12" fill="none" stroke="#f4efe6" stroke-width="5"/>
+    <path d="M46 14c8 11 2.4 16 7.6 24 3.7 5.5 2.3 13-2.8 16 2.8-5.3.5-8.3-2-10.8-2.8 5-7.8 5.5-7.8 12.8 0 5 2.8 7.8 5.6 10-8.3-1.2-14-7.8-14-15.6 0-13 13.4-16 13.4-36z" fill="#ff4d1c"/>
+  </g>
+  <text x="90" y="300" font-family="Georgia, serif" font-size="46" fill="#b8ad99" letter-spacing="2">A SeaFor civic dispatch</text>
+  <text x="86" y="400" font-family="Georgia, serif" font-size="104" font-weight="700" fill="#f4efe6">The Firehose</text>
+  <text x="90" y="470" font-family="Georgia, serif" font-size="44" font-style="italic" fill="#ff4d1c">For when the city is on fire.</text>
+  <text x="90" y="540" font-family="monospace" font-size="28" fill="#b8ad99">Act in 30 seconds, not 30 minutes.</text>
+</svg>
