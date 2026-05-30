@@ -50,6 +50,6 @@ python3 -m http.server 8080
 ## GitHub Pages
 
 Static files only, suitable for GitHub Pages. Because this repo is named
-`picsterola.github.io`, Pages publishes from the default branch root at
-**https://picsterola.github.io/**. Confirm the source under
+`picsterola/Firehose-prototype`, Pages publishes from the default branch root at
+**https://picsterola.github.io/Firehose-prototype/**. Confirm the source under
 **Settings → Pages** (Branch: `main`, folder: `/root`).
