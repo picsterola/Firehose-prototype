@@ -16,8 +16,10 @@ organization. It is independent of any campaign committee.
   served by GitHub Pages.
 - The **production product** (public reader app, internal newsroom tool, and the agent
   ingestion pipeline) lives in **[picsterola/firehose](https://github.com/picsterola/firehose)**.
-- All dispatch content shown here is illustrative and labeled `[PLACEHOLDER]`. No real
-  candidates or active races are named.
+- The sample dispatch uses **real Seattle City Council public-record data** (Council Bill
+  CB 121195 / Ordinance 127436) purely as illustrative sample content. It is sourced from
+  public records, **not live ingestion**, and does not imply production readiness. Every
+  claim links to its public source (Legistar, the Council blog, and SeattleChannel).
 
 ## What this repo intentionally does NOT include
 
